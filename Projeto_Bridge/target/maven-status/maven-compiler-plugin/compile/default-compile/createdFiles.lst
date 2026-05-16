@@ -1,0 +1,11 @@
+concrete\NotaFiscal.class
+implementation\GeradorPDF.class
+Main.class
+abstraction\Documento.class
+concrete\PropostaComercial.class
+concrete\RelatorioGerencial.class
+implementation\GeradorTXT.class
+implementation\GeradorArquivo.class
+implementation\GeradorHTML.class
+concrete\ContratoSimplificado.class
+implementation\GeradorJSON.class

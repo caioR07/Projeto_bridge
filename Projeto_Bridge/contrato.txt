@@ -1,0 +1,41 @@
+RELATÓRIO GERENCIAL
+=========================================
+
+EMPRESA:
+Tech Solutions LTDA
+
+PERÍODO ANALISADO:
+Janeiro/2026 a Abril/2026
+
+INDICADORES DE DESEMPENHO:
+-----------------------------------------
+- Crescimento de vendas: 22%
+- Retenção de clientes: 91%
+- Novos contratos fechados: 37
+- Taxa de satisfação dos clientes: 94%
+- Redução de custos operacionais: 12%
+
+RESULTADOS OBTIDOS:
+-----------------------------------------
+A empresa apresentou crescimento consistente no primeiro quadrimestre.
+O aumento nas vendas foi impulsionado pelas campanhas digitais e
+pela ampliação da equipe comercial.
+
+ANÁLISE FINANCEIRA:
+-----------------------------------------
+- Receita total: R$ 480.000,00
+- Despesas operacionais: R$ 295.000,00
+- Lucro líquido: R$ 185.000,00
+
+OBSERVAÇÕES E RECOMENDAÇÕES:
+-----------------------------------------
+1. Continuar investimento em marketing digital.
+2. Expandir equipe de suporte técnico.
+3. Implementar novos módulos de automação.
+4. Revisar contratos com fornecedores para redução de custos.
+
+RESPONSÁVEL PELO RELATÓRIO:
+Carlos Henrique Silva - Gerente Administrativo
+
+DATA DE EMISSÃO:
+15/05/2026
